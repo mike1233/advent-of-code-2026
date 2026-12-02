@@ -7,5 +7,6 @@
   "chat.commandCenter.enabled": false,
   "chat.agent.enabled": false,
   "claudeCode.enableNewConversationShortcut": false,
-  "claudeCode.enableReopenClosedSessionShortcut": false
+  "claudeCode.enableReopenClosedSessionShortcut": false,
+  "git.autofetch": false
 }
